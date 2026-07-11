@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #020617;
+    color: #e2e8f0;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #020617;
+    color: #e2e8f0;
+  }
+
+  ::selection {
+    background-color: rgba(56, 189, 248, 0.35);
+    color: #f8fafc;
+  }
+}
+
+@layer utilities {
+  .bg-dark-surface {
+    @apply bg-slate-950/95 border-slate-800;
+  }
+
+  .bg-dark-panel {
+    @apply bg-slate-900/95 border-slate-800;
+  }
+
+  .text-muted {
+    @apply text-slate-400;
+  }
+
+  .shadow-neon {
+    @apply shadow-slate-950/40;
+  }
+}
